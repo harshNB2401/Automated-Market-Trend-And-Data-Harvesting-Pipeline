@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-01-15 14:30:00",
+  "count": 10,
+  "note": "Sample output with anonymized data. Real credentials and session data are never committed.",
+  "posts": [
+    {
+      "keyword": "bodycon",
+      "rank": 1,
+      "creator_name": "@fashion_creator_01",
+      "reel_or_post_name": "Elegant bodycon dress collection for evening events #bodycon #fashion",
+      "likes_count": 125400,
+      "post_url": "https://www.instagram.com/p/AnonymizedID01/",
+      "post_type": "Post",
+      "post_date": "2026-01-10",
+      "caption": "Elegant bodycon dress collection #bodycon #fashion #style",
+      "hashtags": [
+        "#bodycon",
+        "#fashion",
+        "#style"
+      ],
+      "trending_score": 127900
+    },
+    {
+      "keyword": "kaftan",
+      "rank": 1,
+      "creator_name": "@boho_chic_01",
+      "reel_or_post_name": "Flowy kaftan for summer beach vibes",
+      "likes_count": 142000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID02/",
+      "post_type": "Reel",
+      "post_date": "2026-01-12",
+      "caption": "Flowy kaftan for summer beach vibes #kaftan #boho #summer",
+      "hashtags": [
+        "#kaftan",
+        "#boho",
+        "#summer"
+      ],
+      "trending_score": 145800
+    },
+    {
+      "keyword": "lehenga",
+      "rank": 1,
+      "creator_name": "@bridal_dreams_01",
+      "reel_or_post_name": "Red lehenga for wedding season",
+      "likes_count": 210000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID03/",
+      "post_type": "Post",
+      "post_date": "2026-01-14",
+      "caption": "Red lehenga for wedding season #lehenga #bridal #wedding",
+      "hashtags": [
+        "#lehenga",
+        "#bridal",
+        "#wedding"
+      ],
+      "trending_score": 215000
+    },
+    {
+      "keyword": "kurti",
+      "rank": 1,
+      "creator_name": "@ethnic_wear_01",
+      "reel_or_post_name": "Cotton kurti for daily wear",
+      "likes_count": 95000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID04/",
+      "post_type": "Post",
+      "post_date": "2026-01-13",
+      "caption": "Cotton kurti for daily wear #kurti #ethnicwear",
+      "hashtags": [
+        "#kurti",
+        "#ethnicwear"
+      ],
+      "trending_score": 97200
+    },
+    {
+      "keyword": "skirts",
+      "rank": 1,
+      "creator_name": "@skirt_love_01",
+      "reel_or_post_name": "Mini skirt styling for summer",
+      "likes_count": 132000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID05/",
+      "post_type": "Reel",
+      "post_date": "2026-01-12",
+      "caption": "Mini skirt styling for summer #skirts #summerfashion",
+      "hashtags": [
+        "#skirts",
+        "#summerfashion"
+      ],
+      "trending_score": 135400
+    },
+    {
+      "keyword": "bodycon",
+      "rank": 2,
+      "creator_name": "@style_house_02",
+      "reel_or_post_name": "Bodycon dress styling tips for every body type",
+      "likes_count": 98700,
+      "post_url": "https://www.instagram.com/p/AnonymizedID06/",
+      "post_type": "Reel",
+      "post_date": "2026-01-08",
+      "caption": "Bodycon dress styling tips #bodyconfashion #ootd",
+      "hashtags": [
+        "#bodyconfashion",
+        "#ootd"
+      ],
+      "trending_score": 101200
+    },
+    {
+      "keyword": "kaftan",
+      "rank": 2,
+      "creator_name": "@desert_bloom_02",
+      "reel_or_post_name": "Embroidered kaftan collection",
+      "likes_count": 118500,
+      "post_url": "https://www.instagram.com/p/AnonymizedID07/",
+      "post_type": "Post",
+      "post_date": "2026-01-09",
+      "caption": "Embroidered kaftan collection #kaftanfashion #embroidery",
+      "hashtags": [
+        "#kaftanfashion",
+        "#embroidery"
+      ],
+      "trending_score": 121100
+    },
+    {
+      "keyword": "lehenga",
+      "rank": 2,
+      "creator_name": "@festive_wear_02",
+      "reel_or_post_name": "Pastel lehenga for festive occasions",
+      "likes_count": 185000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID08/",
+      "post_type": "Reel",
+      "post_date": "2026-01-11",
+      "caption": "Pastel lehenga for festive occasions #festive #lehenga",
+      "hashtags": [
+        "#festive",
+        "#lehenga"
+      ],
+      "trending_score": 189000
+    },
+    {
+      "keyword": "kurti",
+      "rank": 2,
+      "creator_name": "@office_chic_02",
+      "reel_or_post_name": "Office appropriate kurti styles",
+      "likes_count": 78000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID09/",
+      "post_type": "Reel",
+      "post_date": "2026-01-10",
+      "caption": "Office appropriate kurti styles #workwear #kurti",
+      "hashtags": [
+        "#workwear",
+        "#kurti"
+      ],
+      "trending_score": 80000
+    },
+    {
+      "keyword": "skirts",
+      "rank": 2,
+      "creator_name": "@denim_skirt_02",
+      "reel_or_post_name": "Denim skirt outfit ideas",
+      "likes_count": 108000,
+      "post_url": "https://www.instagram.com/p/AnonymizedID10/",
+      "post_type": "Post",
+      "post_date": "2026-01-09",
+      "caption": "Denim skirt outfit ideas #denim #skirts",
+      "hashtags": [
+        "#denim",
+        "#skirts"
+      ],
+      "trending_score": 110500
+    }
+  ]
+}
