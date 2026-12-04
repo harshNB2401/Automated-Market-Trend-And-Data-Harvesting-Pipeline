@@ -1,6 +1,6 @@
-# 📈 Insta Trend Scraper Bot
+# 📈 Automated Market Trend & Data Harvesting Pipeline
 
-A powerful Instagram Trend Detection Bot built in collaboration with **Mathis**, a Belgian entrepreneur, for use in the **clothing brand industry** to detect viral posts and micro-trends early from Instagram Explore.
+A powerful Automated Market Trend & Data Harvesting Pipeline built in collaboration with **Mathis**, a Belgian entrepreneur, for use in the **clothing brand industry** to detect viral posts and micro-trends early from Instagram Explore.
 
 ---
 
