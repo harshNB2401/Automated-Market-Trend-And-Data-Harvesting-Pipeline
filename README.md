@@ -2,7 +2,7 @@
 
 An end-to-end Python + Selenium automation pipeline that scrapes, ranks, and exports the top 5 most-engaged Instagram Reels/posts across fashion keywords (`bodycon`, `kaftan`, `lehenga`, `kurti`, `skirts`) and many more.
 
----
+--- 
 
 ## What It Does
 
