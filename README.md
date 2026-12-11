@@ -12,7 +12,7 @@ An end-to-end Python + Selenium automation pipeline that scrapes, ranks, and exp
 4. **Parses like counts** including `K`/`M` abbreviations (e.g., `1.2K` → 1200)
 5. **Ranks top 5 posts per keyword** by engagement and extracts: keyword, rank, creator, caption, likes, post URL
 
----
+--- 
 
 ## 📊 Sample Output (Anonymized)
 
